@@ -1,15 +1,4 @@
 
-![Header](https://capsule-render.vercel.app/api?type=waving&color=0:7dd3fc,100:bae6fd&height=200&section=header&text=Siddhi%20Chabukswar&fontSize=42&fontColor=0f172a&animation=twinkling&fontAlignY=35&desc=Cybersecurity%20Student&descAlignY=55&descSize=18)
-
-<div align="center">
-
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=900&color=7DD3FC&center=true&vCenter=true&width=650&lines=Cybersecurity+Student;Learning+Python+%26+Web+Development;Exploring+Cybersecurity;Building+Cool+Projects)](https://git.io/typing-svg)
-
-![Profile Views](https://komarev.com/ghpvc/?username=siddhichabukswar-afk&color=7dd3fc&style=for-the-badge)
-
-![Followers](https://img.shields.io/github/followers/siddhichabukswar-afk?style=for-the-badge&color=7dd3fc)
-
-</div>
 
 ## 👩‍💻 Who Am I?
 
