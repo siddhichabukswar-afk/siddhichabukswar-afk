@@ -1,5 +1,1 @@
-- GitHub: siddhichabukswar-afk
-- Title: Cybersecurity Student
-- Accent: #7dd3fc
-- Languages: HTML, JavaScript, CSS, Python, C++
-- Projects: Language of Love and PhishX
+
